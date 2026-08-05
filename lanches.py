@@ -28,7 +28,7 @@ print("=" * 30)
 print(f"Cliente: {nome_cliente}")
 print(f"Total Hambúrguer Top: {total_hambúrguer}")
 print(f"Total Fritas: {total_fritas}")
-print(f"Total refrigerantes: {total_refrigerantes}")
+print(f"Total refrigerante: {total_refrigerante}")
 print(f"Total Hot-Dog: {total_hotdog}")
 
 print(f"Total do pedido: {valor_total}")
